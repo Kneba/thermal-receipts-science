@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Are Thermal Paper Receipts Slowly Killing Us? — An Evidence-Graded Scientific Review</title>
+  <meta name="description" content="A comprehensive, primary-source scientific investigation into BPA, BPS, Pergafast 201, dermal absorption, hand sanitizer effects, and real-world health risk from thermal paper receipts. Built for poidh Bounty #1604." />
+  <meta property="og:title" content="Are Thermal Paper Receipts Slowly Killing Us?" />
+  <meta property="og:description" content="Evidence-graded scientific review of thermal receipt chemicals, dermal absorption, hand sanitizer synergy, cashier vs. consumer risk, and the 250,000x regulatory divide." />
+  <meta property="og:type" content="article" />
+  <style>
+    :root {
+      --bg: #faf8f4;
+      --paper: #ffffff;
+      --ink: #161e26;
+      --muted: #51606e;
+      --subtle: #748494;
+      --border: #e3dfd7;
+      --border-strong: #cfc9be;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --teal: #0f766e;
+      --teal-soft: #f0fdfa;
+      --amber: #b45309;
+      --amber-soft: #fffbeb;
+      --red: #b91c1c;
+      --red-soft: #fef2f2;
+      --purple: #6d28d9;
+      --purple-soft: #f5f3ff;
+      --slate: #334155;
+      --slate-soft: #f1f5f9;
+      --serif: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --radius: 12px;
+      --shadow: 0 1px 3px rgba(22, 30, 38, 0.05), 0 8px 24px rgba(22, 30, 38, 0.04);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 16.5px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top bar */
+    .topbar {
+      background: rgba(250, 248, 244, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .topbar-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .brand-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--teal);
+      display: inline-block;
+    }
+    .nav-links {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+    }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .nav-links a:hover { color: var(--accent); }
+
+    /* Container */
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 36px 20px 80px;
+    }
+
+    /* Hero */
+    .kicker {
+      font-family: var(--mono);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(2rem, 4.4vw, 3.1rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin: 0 0 14px;
+      color: var(--ink);
+    }
+    .subtitle {
+      font-size: 1.15rem;
+      line-height: 1.55;
+      color: var(--muted);
+      margin: 0 0 22px;
+      max-width: 760px;
+    }
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      font-size: 13px;
+      color: var(--subtle);
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+    .meta-row a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .meta-row a:hover { text-decoration: underline; }
+
+    /* Verdict Box */
+    .verdict {
+      background: linear-gradient(135deg, #ffffff 0%, #f4f7fb 100%);
+      border: 1px solid #cbd8ec;
+      border-left: 5px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 24px 26px;
+      box-shadow: var(--shadow);
+      margin-bottom: 26px;
+    }
+    .verdict-label {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .verdict-headline {
+      font-family: var(--serif);
+      font-size: 1.38rem;
+      line-height: 1.32;
+      margin: 0 0 12px;
+      color: var(--ink);
+    }
+    .verdict p {
+      margin: 0;
+      color: #2c3845;
+      font-size: 15.5px;
+    }
+
+    /* Key stats strip */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+    .stat-card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 15px;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+    }
+    .stat-num {
+      font-family: var(--mono);
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.1;
+      margin-bottom: 5px;
+    }
+    .stat-num.blue { color: var(--accent); }
+    .stat-num.red { color: var(--red); }
+    .stat-num.amber { color: var(--amber); }
+    .stat-num.teal { color: var(--teal); }
+    .stat-label {
+      font-size: 12.5px;
+      line-height: 1.35;
+      color: var(--muted);
+    }
+
+    /* Plain English Summary */
+    .plain-box {
+      background: var(--teal-soft);
+      border: 1px solid #99f6e4;
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      margin-bottom: 34px;
+    }
+    .plain-box h2 {
+      margin: 0 0 10px;
+      font-family: var(--serif);
+      font-size: 1.35rem;
+      color: #115e59;
+      border: none;
+      padding: 0;
+    }
+    .plain-box ul {
+      margin: 10px 0 0;
+      padding-left: 20px;
+    }
+    .plain-box li {
+      margin-bottom: 8px;
+      color: #134e4a;
+      font-size: 15.5px;
+    }
+
+    /* Section Headings */
+    section {
+      margin-bottom: 44px;
+    }
+    h2 {
+      font-family: var(--serif);
+      font-size: 1.65rem;
+      line-height: 1.25;
+      margin: 0 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      color: var(--ink);
+    }
+    h3 {
+      font-size: 1.12rem;
+      font-weight: 700;
+      margin: 22px 0 8px;
+      color: var(--ink);
+    }
+    p { margin: 0 0 14px; }
+    a.cite {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--accent);
+      text-decoration: none;
+      background: var(--accent-soft);
+      padding: 1px 5px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    a.cite:hover { background: #dbeafe; text-decoration: underline; }
+
+    /* Evidence Tier Badges */
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin: 10px 0 14px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+      border: 1px solid transparent;
+    }
+    .b-human { background: #dcfce7; color: #166534; border-color: #86efac; }
+    .b-bio { background: #e0f2fe; color: #075985; border-color: #7dd3fc; }
+    .b-invitro { background: #f3e8ff; color: #6b21a8; border-color: #d8b4fe; }
+    .b-animal { background: #fef3c7; color: #92400e; border-color: #fcd34d; }
+    .b-epi { background: #ffedd5; color: #9a3412; border-color: #fdba74; }
+    .b-reg { background: #f1f5f9; color: #334155; border-color: #cbd5e1; }
+
+    /* Cards & Figures */
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      box-shadow: var(--shadow);
+      margin: 18px 0 22px;
+    }
+    .fig-title {
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--ink);
+      margin: 0 0 4px;
+    }
+    .fig-sub {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0 0 16px;
+    }
+    .fig-caption {
+      font-size: 12.5px;
+      color: var(--subtle);
+      margin-top: 12px;
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
+      line-height: 1.5;
+    }
+
+    /* Callouts */
+    .callout {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin: 16px 0;
+      font-size: 15px;
+    }
+    .callout.warn {
+      background: var(--amber-soft);
+      border: 1px solid #fde68a;
+      color: #78350f;
+    }
+    .callout.alert {
+      background: var(--red-soft);
+      border: 1px solid #fecaca;
+      color: #7f1d1d;
+    }
+    .callout.info {
+      background: var(--accent-soft);
+      border: 1px solid #bfdbfe;
+      color: #1e3a8a;
+    }
+    .callout strong { color: inherit; }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 16px 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--paper);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    th, td {
+      padding: 11px 13px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: #f6f4ef;
+      font-weight: 700;
+      font-size: 12.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    tr:last-child td { border-bottom: none; }
+    .mono { font-family: var(--mono); font-size: 13px; }
+
+    /* Interactive Calculator */
+    .calc-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    .field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+    .field select, .field input[type="number"], .field input[type="range"] {
+      width: 100%;
+      font-family: var(--sans);
+      font-size: 14px;
+    }
+    .field select, .field input[type="number"] {
+      padding: 8px 10px;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      background: #fff;
+      color: var(--ink);
+    }
+    .calc-output {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 18px;
+    }
+    .calc-result-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .calc-big {
+      font-family: var(--mono);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    /* Two-column split */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    /* Reference list */
+    .ref-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .filter-btn {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--paper);
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .filter-btn.active {
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+    }
+    .ref-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .ref-item {
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--paper);
+      margin-bottom: 9px;
+      font-size: 13.8px;
+      line-height: 1.5;
+    }
+    .ref-item a { color: var(--accent); text-decoration: none; font-family: var(--mono); font-size: 12px; }
+    .ref-item a:hover { text-decoration: underline; }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+      margin-top: 48px;
+      font-size: 13.5px;
+      color: var(--subtle);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+
+    svg { max-width: 100%; height: auto; display: block; }
+
+    @media (max-width: 760px) {
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .calc-grid, .two-col { grid-template-columns: 1fr; }
+      .container { padding: 24px 16px 60px; }
+      .verdict, .card, .plain-box { padding: 18px 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>Evidence-Graded Science Report &middot; Dec 2026</span>
+      </div>
+      <nav class="nav-links" aria-label="Section navigation">
+        <a href="#summary">Plain English</a>
+        <a href="#chemicals">Chemicals</a>
+        <a href="#skin">Skin &amp; Sanitizer</a>
+        <a href="#calculator">Estimator</a>
+        <a href="#evidence">Human Risk</a>
+        <a href="#controversy">Controversy</a>
+        <a href="#precautions">Precautions</a>
+        <a href="#references">References</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="kicker">Independent Toxicological Review &middot; poidh Base Bounty #1604</div>
+    <h1>Are Thermal Paper Receipts Slowly Killing Us?</h1>
+    <p class="subtitle">
+      A rigorous, primary-source evaluation of bisphenol A (BPA), bisphenol S (BPS), and modern receipt developers—separating controlled human pharmacology from animal models, observational correlations, and internet panic.
+    </p>
+    <div class="meta-row">
+      <span>Published: December 21, 2026</span>
+      <span>Primary sources verified: 22 peer-reviewed &amp; regulatory citations</span>
+      <span>Bounty page: <a href="https://poidh.xyz/base/bounty/1604" target="_blank" rel="noopener">poidh.xyz/base/bounty/1604</a></span>
+    </div>
+
+    <!-- BOTTOM LINE VERDICT -->
+    <div class="verdict" id="verdict">
+      <div class="verdict-label">Bottom-Line Answer</div>
+      <h2 class="verdict-headline" style="border:none;padding:0;margin:0 0 10px;">
+        No, receipts are not &ldquo;slowly killing&rdquo; the average shopper—but the concern is not an overblown myth either.
+      </h2>
+      <p>
+        Thermal paper receipts are coated with <strong>unbound (free) chemical developers</strong>—today overwhelmingly <strong>bisphenol S (BPS, 85% of U.S. receipts)</strong> rather than BPA—that transfer to fingers on contact and absorb through human skin. Unlike dietary exposure, skin absorption <strong>partially bypasses first-pass liver detoxification</strong>, leaving a higher fraction of active, unconjugated bisphenol in the bloodstream for days. For an <strong>average consumer</strong> touching 1–2 dry receipts a day, receipts are a minor slice of total bisphenol exposure compared to food packaging—<em>unless</em> handled right after alcohol hand sanitizer or lotion. For <strong>cashiers</strong> handling hundreds of receipts daily (especially during pregnancy), occupational exposure is measurable, well-documented, and worth minimizing with simple precautions.
+      </p>
+    </div>
+
+    <!-- KEY NUMBERS STRIP -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-num blue">85%</div>
+        <div class="stat-label">of tested U.S. retail receipts (n=571) now use <strong>BPS</strong>; only 1% still use BPA (Miller et al., 2023)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num teal">25% vs 0.4%</div>
+        <div class="stat-label">24-hour ex vivo human skin absorption: <strong>BPA (25%)</strong> vs <strong>BPS (0.4%)</strong> (Reale et al., 2021)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num red">Up to 100&times;</div>
+        <div class="stat-label">dermal penetration boost from alcohol hand sanitizer + skin enhancers (Hormann et al., 2014)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num amber">250,000&times;</div>
+        <div class="stat-label">spread between global BPA safety limits: EFSA 2023 vs. US EPA (Leist et al., 2024)</div>
+      </div>
+    </div>
+
+    <!-- PLAIN ENGLISH SUMMARY -->
+    <div class="plain-box" id="summary">
+      <h2>Plain-English Summary (No Science Background Needed)</h2>
+      <p style="margin-bottom:8px;color:#134e4a;">
+        If you only have 60 seconds, here is what the science actually shows:
+      </p>
+      <ul>
+        <li><strong>Why receipts are different from plastic bottles:</strong> In hard plastic, BPA is chemically locked into a solid chain. On shiny thermal receipt paper, the ink-developing chemical sits loose like invisible chalk dust so a heated printer head can turn it black—meaning it rubs right onto your fingers.</li>
+        <li><strong>&ldquo;BPA-free&rdquo; usually means BPS:</strong> Most stores ditched BPA, and the EU banned it in receipts in 2020. But 85% of U.S. receipts simply switched to its chemical cousin, <strong>BPS</strong>. BPS passes through skin much more slowly than BPA, yet it behaves like a similar hormone mimic in lab/animal tests and California officially listed it as a reproductive and developmental toxicant (2023–2025).</li>
+        <li><strong>Skin is a side door past your liver:</strong> When you swallow trace BPA in canned food, your gut and liver neutralize over 99% of it within hours. When it soaks through your skin, it enters your bloodstream slowly over days while skipping that first liver filter.</li>
+        <li><strong>Hand sanitizer is the real multiplier:</strong> Alcohol-based hand sanitizer and skin lotions dissolve the coating and temporarily open your skin barrier. Grabbing a receipt with wet sanitizer on your hands—and then eating finger food—can spike active blood levels dramatically.</li>
+        <li><strong>Who should actually care:</strong> Touching an occasional dry receipt will not ruin your health. Cashiers touching hundreds per shift—and anyone who is pregnant—have the strongest reason to wear nitrile gloves or wash with soap and water. For everyone else: decline receipts you don&rsquo;t need, don&rsquo;t mix them with hand sanitizer, and wash hands before eating.</li>
+      </ul>
+    </div>
+
+    <!-- EVIDENCE TIER GUIDE -->
+    <div class="card" style="padding:16px 20px;">
+      <div class="fig-title" style="margin-bottom:6px;">How This Report Grades Scientific Evidence</div>
+      <p style="font-size:13.8px;color:var(--muted);margin-bottom:10px;">
+        A core failure of popular health coverage is mixing test-tube results, mouse studies, human correlations, and clinical proof. Every claim below is tagged by study type:
+      </p>
+      <div class="badge-row" style="margin:0;">
+        <span class="badge b-human">Controlled Human Trial</span>
+        <span class="badge b-bio">Human Biomonitoring</span>
+        <span class="badge b-invitro">Ex Vivo Skin / In Vitro</span>
+        <span class="badge b-animal">Animal Toxicology</span>
+        <span class="badge b-epi">Observational Epidemiology</span>
+        <span class="badge b-reg">Regulatory / Systematic Review</span>
+      </div>
+    </div>
+
+    <!-- SECTION 1: CHEMICALS & EVOLUTION -->
+    <section id="chemicals">
+      <h2>1. What Chemicals Are on Modern Thermal Receipts—and Are BPA-Free Alternatives Safer?</h2>
+      <div class="badge-row">
+        <span class="badge b-reg">Market Survey (n=571)</span>
+        <span class="badge b-invitro">Ex Vivo Human Skin</span>
+        <span class="badge b-reg">EU REACH &amp; CA Prop 65</span>
+      </div>
+      <p>
+        Thermal paper does not use ink. Instead, its glossy front side is coated with a heat-reactive layer containing a colorless <strong>leuco dye</strong> (typically a fluoran such as ODB-2), a <strong>sensitizer</strong> to lower the melting point, and a weakly acidic <strong>color developer</strong> making up roughly <strong>1%–2% of the paper&rsquo;s total weight</strong> (~8–20 mg per gram of paper) <a class="cite" href="#ref-biedermann">Biedermann 2010</a> <a class="cite" href="#ref-thayer">Thayer 2016</a>. When the printer head heats specific dots, the developer melts and donates a proton to the dye, turning it black. Crucially, the developer is <strong>free (non-polymerized)</strong> on the surface.
+      </p>
+      <p>
+        Over the past decade, regulatory pressure—most notably the European Union&rsquo;s REACH restriction capping BPA in thermal paper at <strong>&lt;0.02% by weight effective January 2, 2020</strong> (Commission Regulation (EU) 2016/2235) <a class="cite" href="#ref-eu2016">EU 2016/2235</a>—drove BPA nearly off the market. In the largest peer-reviewed U.S. survey, <strong>Miller et al. (2023)</strong> tested 571 retail receipts collected in 2022 using FTIR spectroscopy and compared them to 2017 data <a class="cite" href="#ref-miller">Miller 2023</a>:
+      </p>
+
+      <!-- FIGURE 1 SVG: Chemical Shift & Skin Absorption -->
+      <div class="card">
+        <div class="fig-title">Figure 1. What Replaced BPA—and How Much Crosses Human Skin in 24 Hours</div>
+        <div class="fig-sub">Left: Share of U.S. retail receipts (n = 571, Miller et al., 2023). Right: Ex vivo human skin absorption after 24 h (Reale et al., 2021).</div>
+        <svg viewBox="0 0 820 265" role="img" aria-label="Comparison of receipt developer prevalence and human skin absorption">
+          <!-- Left Panel -->
+          <text x="16" y="22" font-size="13" font-weight="700" fill="#161e26">U.S. Receipt Market Share (2022, n=571)</text>
+          <!-- BPS 85% -->
+          <text x="16" y="60" font-size="12.5" fill="#161e26" font-weight="600">Bisphenol S (BPS)</text>
+          <rect x="155" y="45" width="210" height="22" rx="4" fill="#eef2f6"/>
+          <rect x="155" y="45" width="178.5" height="22" rx="4" fill="#1d4ed8"/>
+          <text x="340" y="61" font-size="12.5" font-family="ui-monospace,monospace" font-weight="700" fill="#1d4ed8">85%</text>
+
+          <!-- Pergafast 201 12% -->
+          <text x="16" y="102" font-size="12.5" fill="#161e26" font-weight="600">Pergafast 201</text>
+          <rect x="155" y="87" width="210" height="22" rx="4" fill="#eef2f6"/>
+          <rect x="155" y="87" width="25.2" height="22" rx="4" fill="#0f766e"/>
+          <text x="188" y="103" font-size="12.5" font-family="ui-monospace,monospace" font-weight="700" fill="#0f766e">12%</text>
+
+          <!-- BPA 1% -->
+          <text x="16" y="144" font-size="12.5" fill="#161e26" font-weight="600">Bisphenol A (BPA)</text>
+          <rect x="155" y="129" width="210" height="22" rx="4" fill="#eef2f6"/>
+          <rect x="155" y="129" width="4" height="22" rx="2" fill="#b91c1c"/>
+          <text x="166" y="145" font-size="12.5" font-family="ui-monospace,monospace" font-weight="700" fill="#b91c1c">1%</text>
+
+          <!-- Vitamin C / D-8 / NKK-1304 -->
+          <text x="16" y="186" font-size="12.5" fill="#161e26" font-weight="600">Vit. C / D-8 / NKK</text>
+          <rect x="155" y="171" width="210" height="22" rx="4" fill="#eef2f6"/>
+          <rect x="155" y="171" width="4" height="22" rx="2" fill="#64748b"/>
+          <text x="166" y="187" font-size="12.5" font-family="ui-monospace,monospace" font-weight="700" fill="#64748b">&lt;1% each</text>
+
+          <!-- Divider -->
+          <line x1="415" y1="12" x2="415" y2="225" stroke="#e3dfd7" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+          <!-- Right Panel -->
+          <text x="438" y="22" font-size="13" font-weight="700" fill="#161e26">24h Ex Vivo Human Skin Absorption</text>
+          <!-- BPA 25% -->
+          <text x="438" y="60" font-size="12.5" fill="#161e26" font-weight="600">BPA (legacy)</text>
+          <rect x="560" y="45" width="200" height="22" rx="4" fill="#eef2f6"/>
+          <rect x="560" y="45" width="166" height="22" rx="4" fill="#b91c1c"/>
+          <text x="733" y="61" font-size="12.5" font-family="ui-monospace,monospace" font-weight="700" fill="#b91c1c">25%</text>
+
+          <!-- D-8 17% -->
+          <text x="438" y="102" font-size="12.5" fill="#161e26" font-weight="600">D-8 (BPSIP)</text>
+          <rect x="560" y="87" width="200" height="22" rx="4" fill="#eef2f6"/>
+          <rect x="560" y="87" width="113" height="22" rx="4" fill="#b45309"/>
+          <text x="680" y="103" font-size="12.5" font-family="ui-monospace,monospace" font-weight="700" fill="#b45309">17%</text>
+
+          <!-- BPS 0.4% -->
+          <text x="438" y="144" font-size="12.5" fill="#161e26" font-weight="600">BPS (85% mkt)</text>
+          <rect x="560" y="129" width="200" height="22" rx="4" fill="#eef2f6"/>
+          <rect x="560" y="129" width="5" height="22" rx="2" fill="#1d4ed8"/>
+          <text x="572" y="145" font-size="12.5" font-family="ui-monospace,monospace" font-weight="700" fill="#1d4ed8">0.4%</text>
+
+          <!-- Pergafast 201 <0.4% -->
+          <text x="438" y="186" font-size="12.5" fill="#161e26" font-weight="600">Pergafast 201</text>
+          <rect x="560" y="171" width="200" height="22" rx="4" fill="#eef2f6"/>
+          <rect x="560" y="171" width="3" height="22" rx="1.5" fill="#0f766e"/>
+          <text x="570" y="187" font-size="12.5" font-family="ui-monospace,monospace" font-weight="700" fill="#0f766e">&lt;0.4%</text>
+
+          <!-- Takeaway note -->
+          <rect x="16" y="216" width="788" height="36" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+          <text x="28" y="238" font-size="12" fill="#334155">
+            Key nuance: BPS crosses skin ~60&times; less readily than BPA in 24h ex vivo tests, yet retains in skin and carries comparable endocrine hazard.
+          </text>
+        </svg>
+        <div class="fig-caption">
+          Sources: Miller et al. (2023), <em>Environmental Pollution</em> 335:122232; Reale, Vernez &amp; Hopf (2021), <em>Annals of Work Exposures and Health</em>. Note: Large national U.S. chains were far more likely than local/regional stores to adopt phenol-free Pergafast 201 or Vitamin C paper.
+        </div>
+      </div>
+
+      <h3>Are &ldquo;BPA-Free&rdquo; Receipts Actually Safer? The Nuanced Truth</h3>
+      <p>
+        The answer depends on <em>which</em> replacement is used—and illustrates the toxicology problem known as <strong>regrettable substitution</strong>:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Developer</th>
+              <th>Share (U.S. 2022)</th>
+              <th>Skin Permeation</th>
+              <th>Hazard Profile &amp; Regulatory Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>BPA</strong><br><span class="mono">Bisphenol A</span></td>
+              <td class="mono">~1%</td>
+              <td>High (25% ex vivo in 24h)</td>
+              <td>Well-established endocrine disruptor; banned in EU thermal paper (2020) and EU food contact materials (Dec 2024, EU 2024/3190).</td>
+            </tr>
+            <tr>
+              <td><strong>BPS</strong><br><span class="mono">Bisphenol S</span></td>
+              <td class="mono">85%</td>
+              <td>Much lower (0.4% ex vivo), but substantial skin retention</td>
+              <td>Hormonal potency in the <strong>same order of magnitude as BPA</strong> <a class="cite" href="#ref-rochester">Rochester 2015</a>. Listed under <strong>California Prop 65</strong> for female reproductive (Dec 2023), male reproductive (Jan 2025), and developmental toxicity (Dec 2025) <a class="cite" href="#ref-oehha">OEHHA 2025</a>.</td>
+            </tr>
+            <tr>
+              <td><strong>Pergafast 201</strong><br><span class="mono">Sulfonylurea</span></td>
+              <td class="mono">12%</td>
+              <td>Very low (&lt;0.4% ex vivo)</td>
+              <td>Non-bisphenol; appears lower-risk on dermal uptake, though long-term human toxicology and environmental persistence data remain much sparser than for BPA/BPS <a class="cite" href="#ref-bjornsdotter">Bj&ouml;rnsdotter 2017</a>.</td>
+            </tr>
+            <tr>
+              <td><strong>D-8 (BPSIP)</strong></td>
+              <td class="mono">&lt;1%</td>
+              <td>Moderate-High (17% ex vivo)</td>
+              <td>Structurally related to BPS; detected in cashier urine and serum more frequently than BPA/BPS in <a class="cite" href="#ref-thayer">Thayer 2016</a>.</td>
+            </tr>
+            <tr>
+              <td><strong>Vitamin C / Blue4est / Lignin</strong></td>
+              <td class="mono">&lt;1% (growing)</td>
+              <td>Minimal / None</td>
+              <td><strong>Appvion Alpha Free</strong> (ascorbic acid) and <strong>Koehler Blue4est</strong> (physical micro-bubbles, zero chemical developer, bluish-gray paper). In 2026, <strong>Nelis et al. (<em>Science Advances</em>)</strong> demonstrated bio-based lignin-xylan thermal paper with <strong>100–1,000&times; lower estrogenicity than BPA</strong> <a class="cite" href="#ref-nelis">Nelis 2026</a>.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 2: SKIN ABSORPTION & HAND SANITIZER -->
+    <section id="skin">
+      <h2>2. Can Receipt Chemicals Absorb Through Skin—and What Does Hand Sanitizer Do?</h2>
+      <div class="badge-row">
+        <span class="badge b-human">Controlled Human Trials (Isotope-Labeled)</span>
+        <span class="badge b-invitro">Ex Vivo Skin &amp; PBPK</span>
+        <span class="badge b-reg">2026 Systematic Review (71 Studies)</span>
+      </div>
+      <p>
+        <strong>Yes—conclusively.</strong> Multiple controlled human trials using isotope-labeled BPA (which rules out contamination from food or lab plasticware) have proven systemic dermal absorption from handling thermal paper:
+      </p>
+      <ul>
+        <li><strong>Transfer onto fingers:</strong> Holding a BPA thermal receipt for just 5 seconds transfers roughly <strong>1.1 &mu;g</strong> (range 0.2–6 &mu;g) to dry fingertips—and <strong>~10&times; more</strong> if fingers are wet or greasy <a class="cite" href="#ref-biedermann">Biedermann 2010</a>.</li>
+        <li><strong>Controlled glove crossover trial:</strong> In a randomized crossover study published in <em>JAMA</em> (n=24), handling thermal receipts continuously for 2 hours without gloves raised geometric mean urinary BPA from <strong>1.8 to 5.8 &mu;g/L</strong> (p = 0.005), peaking at <strong>11.1 &mu;g/L at 8 hours</strong> and remaining elevated at 24 hours. Wearing <strong>nitrile gloves completely prevented the spike</strong> <a class="cite" href="#ref-ehrlich">Ehrlich 2014</a>.</li>
+        <li><strong>Why skin absorption is pharmacokinetically different from eating:</strong> When you ingest BPA in food, gut and liver enzymes conjugate &gt;99% into inactive BPA-glucuronide within hours (first-pass metabolism), clearing it within 24 hours. In contrast, <strong>Liu &amp; Martin (2017)</strong> gave volunteers isotope-labeled receipts (BPA-d<sub>16</sub>) for 5 minutes and found linear urinary excretion over 2–5 days, detectable BPA up to <strong>7–9 days later</strong>, and a much higher fraction of <strong>free (bioactive) BPA</strong> in urine (<strong>0.71%–8.3%</strong> dermal vs. <strong>0.29%–1.4%</strong> oral) <a class="cite" href="#ref-liu2017">Liu &amp; Martin 2017</a>.</li>
+        <li><strong>Confirming the dermal reservoir:</strong> The U.S. NIEHS/NTP human dermal dosing trial (<strong>Sasso et al., 2020</strong>, 100 &mu;g/kg d<sub>6</sub>-BPA over 12 h in 10 adults) measured terminal serum half-lives of <strong>21.4 &plusmn; 9.8 h (total)</strong> and <strong>17.6 &plusmn; 7.7 h (free)</strong>—roughly 3–4&times; slower than oral clearance—confirming that skin acts as a slow-release reservoir <a class="cite" href="#ref-sasso">Sasso 2020</a>.</li>
+        <li><strong>BPA vs. BPS in live humans:</strong> In a follow-up controlled human trial, <strong>Liu &amp; Martin (2019)</strong> confirmed BPS has a lower skin permeability slope than BPA, though both showed negligible skin-level detoxification <a class="cite" href="#ref-liu2019">Liu &amp; Martin 2019</a>. A <strong>2026 systematic review of 71 studies</strong> (<strong>Nyakundi &amp; Wang, 2026</strong>) concluded that BPA has the strongest evidence for systemic dermal uptake, while BPS shows lower transdermal passage but <strong>substantial skin retention</strong> <a class="cite" href="#ref-nyakundi">Nyakundi 2026</a>.</li>
+      </ul>
+
+      <!-- FIGURE 2 SVG: Oral vs Dermal Pharmacokinetics -->
+      <div class="card">
+        <div class="fig-title">Figure 2. Why Skin Exposure Behaves Differently From Eating BPA</div>
+        <div class="fig-sub">Conceptual toxicokinetic contrast based on Liu &amp; Martin (2017, <em>ES&amp;T</em>) and Sasso et al. (2020, <em>Environ. Int.</em>).</div>
+        <svg viewBox="0 0 820 205" role="img" aria-label="Comparison of oral vs dermal BPA metabolism and clearance">
+          <!-- Oral Box -->
+          <rect x="14" y="14" width="382" height="176" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+          <text x="30" y="38" font-size="13.5" font-weight="700" fill="#0f766e">ORAL ROUTE (Food / Canned Linings)</text>
+          <text x="30" y="64" font-size="12.5" fill="#334155">1. Gut &amp; liver first-pass glucuronidation</text>
+          <text x="30" y="84" font-size="12.5" fill="#334155">2. &gt;98.5%–99.7% rapidly inactivated</text>
+          <text x="30" y="104" font-size="12.5" fill="#334155">3. Urinary peak &lt;5 h; cleared within ~24 h</text>
+          <rect x="30" y="124" width="348" height="48" rx="6" fill="#f0fdfa" stroke="#99f6e4"/>
+          <text x="42" y="144" font-size="12" font-weight="700" fill="#115e59">Free (bioactive) fraction in urine: 0.29%–1.4%</text>
+          <text x="42" y="162" font-size="11.5" fill="#134e4a">Fast spike, fast clearance, low active share</text>
+
+          <!-- Dermal Box -->
+          <rect x="422" y="14" width="384" height="176" rx="10" fill="#fffbeb" stroke="#fcd34d"/>
+          <text x="438" y="38" font-size="13.5" font-weight="700" fill="#b45309">DERMAL ROUTE (Thermal Paper Receipts)</text>
+          <text x="438" y="64" font-size="12.5" fill="#451a03">1. Absorbs into stratum corneum (skin reservoir)</text>
+          <text x="438" y="84" font-size="12.5" fill="#451a03">2. Partially bypasses first-pass liver inactivation</text>
+          <text x="438" y="104" font-size="12.5" fill="#451a03">3. Half-life ~18–21 h; detectable up to 7–9 days</text>
+          <rect x="438" y="124" width="352" height="48" rx="6" fill="#fef3c7" stroke="#f59e0b"/>
+          <text x="450" y="144" font-size="12" font-weight="700" fill="#92400e">Free (bioactive) fraction in urine: 0.71%–8.3%</text>
+          <text x="450" y="162" font-size="11.5" fill="#78350f">Prolonged release + higher bioactive share (~6&times; higher)</text>
+        </svg>
+      </div>
+
+      <h3>The Hand Sanitizer &amp; Lotion Multiplier</h3>
+      <div class="callout alert">
+        <strong>What Hormann et al. (2014, <em>PLOS ONE</em>) found—and its real-world caveat:</strong>
+        Alcohol-based hand sanitizers and many skin lotions contain dermal penetration enhancers (ethanol, propylene glycol, isopropyl myristate) that can increase transdermal uptake of lipophilic compounds by <strong>up to 100-fold</strong>. When volunteers held BPA thermal receipts immediately after applying hand sanitizer and then ate French fries with the same hand, serum <strong>unconjugated (bioactive) BPA</strong> spiked to an average maximum of <strong>~7 ng/mL</strong> and urinary total BPA reached <strong>~20 &mu;g/g creatinine</strong> within 90 minutes <a class="cite" href="#ref-hormann">Hormann 2014</a>.
+        <br><br>
+        <strong>Important methodological caveat:</strong> This was a worst-case protocol—subjects held receipts with <em>wet</em> sanitizer still on their hands for up to 4 minutes and immediately ate greasy finger food (combining dermal + hand-to-mouth oral/sublingual uptake). Briefly pocketing a receipt with dry hands 10 minutes after sanitizing produces a much smaller dose. Still, the practical lesson is unambiguous: <em>never use alcohol hand sanitizer right before—or as a way to &ldquo;clean up&rdquo; after—touching receipts.</em>
+      </div>
+    </section>
+
+    <!-- SECTION 3: INTERACTIVE EXPOSURE ESTIMATOR -->
+    <section id="calculator">
+      <h2>3. Interactive Exposure Estimator: How Big Is Your Receipt Dose?</h2>
+      <p>
+        Explore how handling frequency, hand condition, and receipt chemistry change estimated daily dermal bisphenol intake—and how that compares against the world&rsquo;s conflicting regulatory safety thresholds.
+      </p>
+      <div class="card">
+        <div class="calc-grid">
+          <div class="field">
+            <label for="preset">Profile Preset</label>
+            <select id="preset">
+              <option value="avg">Average consumer (2 receipts/day, dry hands)</option>
+              <option value="sanitizer">Consumer + hand sanitizer (2 receipts/day, wet sanitizer)</option>
+              <option value="cashier-bps">Retail cashier (200 receipts/day, modern BPS, dry)</option>
+              <option value="cashier-bpa">Retail cashier (200 receipts/day, legacy BPA, dry)</option>
+              <option value="cashier-san">Retail cashier + frequent sanitizer (200/day, BPS)</option>
+              <option value="gloves">Cashier wearing nitrile gloves (200/day)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="chem">Receipt Developer Chemistry</label>
+            <select id="chem">
+              <option value="bps">BPS (85% of U.S. receipts; lower skin uptake)</option>
+              <option value="bpa">BPA (1% U.S., banned in EU; high skin uptake)</option>
+              <option value="pf201">Pergafast 201 (12% U.S.; very low skin uptake)</option>
+              <option value="free">Phenol-free / Blue4est / Vitamin C (zero bisphenol)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="receipts">Receipts Handled Per Day: <strong id="receiptsVal" class="mono">2</strong></label>
+            <input type="range" id="receipts" min="0" max="400" value="2" step="1" />
+          </div>
+          <div class="field">
+            <label for="hand">Hand Condition</label>
+            <select id="hand">
+              <option value="dry">Dry, clean hands (baseline 1&times;)</option>
+              <option value="wet">Wet or greasy hands (~5–10&times; transfer)</option>
+              <option value="sanitizer">Right after alcohol hand sanitizer / lotion (~25–50&times; effective uptake)</option>
+              <option value="gloves">Nitrile gloves (~0.02&times; / negligible)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="calc-output">
+          <div class="calc-result-row">
+            <div>
+              <div style="font-size:12px;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);font-weight:700;">Estimated Daily Dermal Intake (70 kg adult)</div>
+              <div class="calc-big" id="doseOut">0.0002 – 0.001 &mu;g/kg bw/day</div>
+            </div>
+            <div id="riskTag" class="badge b-human" style="font-size:12px;padding:5px 10px;">Low (Typical Consumer)</div>
+          </div>
+          <div id="calcNote" style="font-size:13.5px;color:#334155;margin-bottom:14px;"></div>
+
+          <!-- Log-scale SVG threshold bar -->
+          <svg id="thresholdSvg" viewBox="0 0 760 112" role="img" aria-label="Log-scale comparison of estimated exposure against regulatory thresholds">
+            <rect x="20" y="38" width="720" height="16" rx="8" fill="#e2e8f0"/>
+            <!-- Colored zones -->
+            <rect x="20" y="38" width="160" height="16" rx="8" fill="#bbf7d0"/>
+            <rect x="180" y="38" width="240" height="16" fill="#fef08a"/>
+            <rect x="420" y="38" width="320" height="16" rx="8" fill="#fecaca"/>
+            <!-- Threshold ticks: log10 from -5 (0.00001) to +2 (100) => range 7 decades across 720px -->
+            <!-- EFSA 2023: 0.0002 => log10 = -3.699 => x = 20 + (1.301/7)*720 = 154 -->
+            <line x1="154" y1="26" x2="154" y2="68" stroke="#b91c1c" stroke-width="2"/>
+            <text x="154" y="84" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b91c1c">EFSA 2023</text>
+            <text x="154" y="97" text-anchor="middle" font-size="10" font-family="ui-monospace,monospace" fill="#64748b">0.0002</text>
+
+            <!-- BfR 2023: 0.2 => log10 = -0.699 => x = 20 + (4.301/7)*720 = 462 -->
+            <line x1="462" y1="26" x2="462" y2="68" stroke="#b45309" stroke-width="2"/>
+            <text x="462" y="84" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b45309">BfR 2023</text>
+            <text x="462" y="97" text-anchor="middle" font-size="10" font-family="ui-monospace,monospace" fill="#64748b">0.2</text>
+
+            <!-- EFSA 2015: 4 => log10 = 0.602 => x = 20 + (5.602/7)*720 = 596 -->
+            <line x1="596" y1="26" x2="596" y2="68" stroke="#334155" stroke-width="2"/>
+            <text x="596" y="84" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">EFSA 2015</text>
+            <text x="596" y="97" text-anchor="middle" font-size="10" font-family="ui-monospace,monospace" fill="#64748b">4.0</text>
+
+            <!-- US EPA RfD: 50 => log10 = 1.699 => x = 20 + (6.699/7)*720 = 709 -->
+            <line x1="709" y1="26" x2="709" y2="68" stroke="#1e293b" stroke-width="2"/>
+            <text x="709" y="84" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e293b">US EPA RfD</text>
+            <text x="709" y="97" text-anchor="middle" font-size="10" font-family="ui-monospace,monospace" fill="#64748b">50 &mu;g/kg/d</text>
+
+            <!-- Dynamic marker -->
+            <g id="doseMarker" transform="translate(170, 0)">
+              <polygon points="0,34 -7,22 7,22" fill="#1d4ed8"/>
+              <text x="0" y="15" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">Your Estimate</text>
+            </g>
+          </svg>
+          <div style="font-size:11.8px;color:var(--subtle);margin-top:6px;">
+            Model basis: Biedermann (2010) fingertip transfer (~1.1 &mu;g dry, saturating with repeated contact so high receipt counts scale sub-linearly), Reale (2021) 24h skin absorption ratios (BPA 25%, BPS ~0.4%–2% accounting for skin retention/real-world transfer), and Hormann (2014) sanitizer enhancement. Regulatory lines shown are BPA health-based guidance values (&mu;g/kg bw/day, log<sub>10</sub> scale); BPS does not yet have a harmonized federal TDI.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: EVIDENCE OF HUMAN HEALTH OUTCOMES -->
+    <section id="evidence">
+      <h2>4. Does Receipt Exposure Cause Endocrine Disruption or Disease in Humans?</h2>
+      <p>
+        This is where precision matters most. We must separate <strong>four distinct tiers of scientific evidence</strong> rather than collapsing them into a single headline:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Evidence Tier</th>
+              <th>What It Shows</th>
+              <th>Key Limitations</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="badge b-invitro">In Vitro / Mechanistic</span></td>
+              <td>Both BPA and BPS bind estrogen receptors (ER&alpha;, ER&beta;, membrane-bound receptors), ERR&gamma;, and disrupt thyroid/androgen/PPAR&gamma; signaling at nanomolar concentrations <a class="cite" href="#ref-rochester">Rochester 2015</a>.</td>
+              <td>Cells in a dish lack whole-body metabolism, blood-protein binding, and clearance kinetics.</td>
+            </tr>
+            <tr>
+              <td><span class="badge b-animal">Animal Toxicology</span></td>
+              <td>Rodent studies report immune (Th17 cell expansion in mice—EFSA&rsquo;s 2023 critical endpoint), reproductive, mammary, prostate, and metabolic alterations at low doses <a class="cite" href="#ref-efsa2023">EFSA 2023</a> <a class="cite" href="#ref-heindel">Heindel 2020</a>.</td>
+              <td>Species differences in metabolism; major scientific disagreement over non-monotonic low-dose effects vs. guideline GLP toxicology <a class="cite" href="#ref-camacho">Camacho 2019</a>.</td>
+            </tr>
+            <tr>
+              <td><span class="badge b-epi">Human Observational Epidemiology</span></td>
+              <td>Large cohorts (e.g., NHANES, ECHO) find statistical associations between higher urinary BPA/BPS and type 2 diabetes, obesity, cardiovascular markers, reduced fertility parameters, and childhood allergic/neurobehavioral outcomes <a class="cite" href="#ref-vom-saal">Vom Saal 2024</a>.</td>
+              <td><strong>Correlation &ne; causation.</strong> High urinary BPA tracks processed/canned food diets (confounding), and spot urine reflects only recent hours of exposure.</td>
+            </tr>
+            <tr>
+              <td><span class="badge b-human">Demonstrated Human Causality (Receipts)</span></td>
+              <td><strong>Proven:</strong> Handling receipts causes measurable systemic uptake of BPA/BPS in humans <a class="cite" href="#ref-ehrlich">Ehrlich 2014</a> <a class="cite" href="#ref-sasso">Sasso 2020</a>.<br><strong>Not proven:</strong> No clinical study has directly proven that <em>thermal receipt handling alone</em> causes a specific chronic disease in humans.</td>
+              <td>Long-term randomized trials intentionally exposing humans to endocrine disruptors would be unethical; risk must be inferred by linking verified internal doses to toxicological thresholds.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 5: CONSUMER VS CASHIER VS DIET -->
+    <section id="comparison">
+      <h2>5. Average Consumer vs. Cashier—and How Receipts Compare to Everyday Food</h2>
+      <div class="badge-row">
+        <span class="badge b-bio">Occupational Biomonitoring</span>
+        <span class="badge b-reg">EFSA &amp; EEA HBM4EU (2023)</span>
+      </div>
+      <p>
+        For the <strong>general public</strong>, food and beverages—particularly canned goods with epoxy linings and certain food-contact plastics—account for roughly <strong>80%–95%+ of total BPA intake</strong> <a class="cite" href="#ref-efsa2023">EFSA 2023</a>. In September 2023, the European Environment Agency (EEA), analyzing the EU-wide HBM4EU biomonitoring dataset across 11 countries, reported that <strong>up to 100% of tested Europeans exceeded EFSA&rsquo;s new 2023 TDI</strong> from background exposure alone <a class="cite" href="#ref-eea">EEA 2023</a>. Against that backdrop, touching 1–2 dry receipts a day is a small incremental share of total intake—though because dermal exposure bypasses first-pass liver conjugation, its share of <em>unconjugated (active)</em> blood bisphenol is disproportionately larger than its share of total urinary mass <a class="cite" href="#ref-liu2017">Liu &amp; Martin 2017</a>.
+      </p>
+      <p>
+        For <strong>cashiers and retail workers</strong>, however, receipts become a substantial occupational source—though real-world studies show meaningful variation across workplaces:
+      </p>
+      <div class="two-col">
+        <div class="card" style="margin:0;">
+          <div class="fig-title">Studies Showing Clear Occupational Elevation</div>
+          <ul style="padding-left:18px;margin:10px 0 0;font-size:14.5px;">
+            <li style="margin-bottom:8px;"><strong>Ndaw et al. (2016, France):</strong> 90 cashiers vs. 44 controls. Median urinary total BPA was <strong>8.92 &mu;g/L</strong> (6.76 &mu;g/g cr) in cashiers vs. <strong>3.54 &mu;g/L</strong> (2.89 &mu;g/g cr) in controls—roughly <strong>2.5&times; higher</strong> <a class="cite" href="#ref-ndaw">Ndaw 2016</a>.</li>
+            <li style="margin-bottom:8px;"><strong>Thayer et al. (2016, U.S. NIEHS):</strong> 77 cashiers vs. 25 non-cashiers. Post-shift urinary <strong>BPS</strong> rose significantly over pre-shift in cashiers handling BPS receipts; BPA cashiers exceeded non-cashiers; D-8 (BPSIP) appeared more frequently in cashier urine &amp; serum <a class="cite" href="#ref-thayer">Thayer 2016</a>.</li>
+            <li><strong>Ehrlich et al. (2014, <em>JAMA</em>):</strong> 2 hours of continuous ungloved handling tripled urinary BPA (1.8 &rarr; 5.8 &mu;g/L; 11.1 &mu;g/L at 8 h), completely blocked by nitrile gloves <a class="cite" href="#ref-ehrlich">Ehrlich 2014</a>.</li>
+          </ul>
+        </div>
+        <div class="card" style="margin:0;">
+          <div class="fig-title">Important Counter-Evidence &amp; Nuance</div>
+          <ul style="padding-left:18px;margin:10px 0 0;font-size:14.5px;">
+            <li style="margin-bottom:8px;"><strong>Porras et al. (2014, Finland):</strong> In simulated supermarket cashier shifts, urinary BPA remained below the Finnish non-occupational 95th percentile (<strong>8 &mu;g/L</strong>), with calculated intake <strong>&lt;0.2 &mu;g/kg bw/day</strong>—well below the 2015 EFSA TDI (4 &mu;g/kg/day), though still far above the 2023 EFSA TDI <a class="cite" href="#ref-porras">Porras 2014</a>.</li>
+            <li style="margin-bottom:8px;"><strong>Lack of simple dose-count correlation:</strong> Ndaw et al. (2016) found no linear correlation between exact receipt count and urinary BPA, highlighting that skin moisture, lotion/sanitizer use, and hand-to-mouth habits drive big person-to-person swings.</li>
+            <li><strong>BPS shift matters:</strong> Because BPS permeates intact skin far less readily than BPA <a class="cite" href="#ref-reale">Reale 2021</a>, modern cashiers handling dry BPS receipts likely absorb less systemic mass than 2010-era BPA cashiers—yet BPS is still measurably absorbed <a class="cite" href="#ref-thayer">Thayer 2016</a>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: SCIENTIFIC CONTROVERSY & UNCERTAINTY -->
+    <section id="controversy">
+      <h2>6. Why Scientists &amp; Regulators Disagree by 250,000-Fold</h2>
+      <div class="badge-row">
+        <span class="badge b-reg">EFSA vs. BfR / EMA / FDA</span>
+        <span class="badge b-animal">CLARITY-BPA Split</span>
+      </div>
+      <p>
+        Any honest assessment of thermal receipts must confront the deepest controversy in modern chemical risk assessment: <strong>regulatory agencies looking at the same BPA literature have arrived at safety thresholds spanning 5 orders of magnitude (250,000&times;)</strong> <a class="cite" href="#ref-leist">Leist 2024</a>.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Agency &amp; Year</th>
+              <th>BPA Guidance Value</th>
+              <th>Basis &amp; Position</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>EFSA (Apr 2023)</strong><br>European Food Safety Authority</td>
+              <td class="mono" style="color:var(--red);font-weight:700;">0.2 ng/kg bw/day<br>(0.0002 &mu;g/kg/day)</td>
+              <td>20,000&times; cut from 2015 TDI based on increased <strong>Th17 immune cells in mice</strong>. Concluded dietary exposure poses a health concern across all age groups; triggered EU&rsquo;s Dec 2024 ban on BPA in food-contact materials (EU 2024/3190) <a class="cite" href="#ref-efsa2023">EFSA 2023</a>.</td>
+            </tr>
+            <tr>
+              <td><strong>German BfR (2023)</strong><br>&amp; <strong>EMA (2023)</strong></td>
+              <td class="mono" style="color:var(--amber);font-weight:700;">0.2 &mu;g/kg bw/day<br>(1,000&times; higher)</td>
+              <td>Formally dissented from EFSA. Argued the mouse Th17 shift is an intermediate biomarker without proven adverse clinical disease in humans; derived a 1,000&times; higher TDI (still 20&times; stricter than 2015) <a class="cite" href="#ref-vom-saal">Vom Saal 2024</a>.</td>
+            </tr>
+            <tr>
+              <td><strong>EFSA (2015)</strong><br>Prior temporary TDI</td>
+              <td class="mono">4.0 &mu;g/kg bw/day</td>
+              <td>Based on kidney weight changes in mice (with dermal/thermal paper explicitly factored into the 2015 reassessment).</td>
+            </tr>
+            <tr>
+              <td><strong>U.S. EPA RfD / FDA</strong></td>
+              <td class="mono">50 &mu;g/kg bw/day<br>(NOAEL 5 mg/kg/d)</td>
+              <td>Relies heavily on GLP guideline toxicology—including the FDA/NCTR <strong>CLARITY-BPA Core Study</strong> (<strong>Camacho et al., 2019</strong>), which reported minimal low-dose effects below 2,500 &mu;g/kg/day <a class="cite" href="#ref-camacho">Camacho 2019</a>.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout info">
+        <strong>The CLARITY-BPA Divide:</strong> The U.S. government funded CLARITY-BPA specifically to settle the BPA debate by splitting rats from the exact same colony between FDA guideline toxicologists and independent academic labs. It ended in a split verdict: the FDA Core Study (<a class="cite" href="#ref-camacho">Camacho 2019</a>) concluded routine low doses were largely benign, while academic grantees (<a class="cite" href="#ref-prins">Prins 2018</a>; <a class="cite" href="#ref-heindel">Heindel 2020</a>) reported non-monotonic low-dose effects across prostate, mammary, brain, ovary, and cardiac tissues. Where you stand on &ldquo;how dangerous are receipts?&rdquo; depends heavily on which side of this toxicological debate you find more persuasive.
+      </div>
+      <p>
+        <strong>Major remaining knowledge gaps:</strong> (1) Long-term human health data on newer non-bisphenol developers (Pergafast 201, NKK-1304) remain sparse; (2) BPS has far fewer human dermal pharmacokinetic studies than BPA; and (3) real-world combined exposure to mixtures of bisphenols + phthalates is difficult to isolate in human cohorts.
+      </p>
+    </section>
+
+    <!-- SECTION 7: PRACTICAL PRECAUTIONS -->
+    <section id="precautions">
+      <h2>7. What Should You Actually Do? (Proportionate, Zero-Panic Precautions)</h2>
+      <div class="two-col">
+        <div class="card" style="margin:0;border-top:4px solid var(--teal);">
+          <div class="fig-title">For Everyday Consumers</div>
+          <ol style="padding-left:18px;margin:10px 0 0;font-size:14.8px;">
+            <li style="margin-bottom:8px;"><strong>Decline paper receipts you don&rsquo;t need</strong>—opt for email/digital receipts or skip them for small purchases.</li>
+            <li style="margin-bottom:8px;"><strong>Don&rsquo;t pair receipts with hand sanitizer or lotion.</strong> Wait until hands are fully dry, and never use alcohol sanitizer to &ldquo;wash off&rdquo; after touching receipts.</li>
+            <li style="margin-bottom:8px;"><strong>Wash with soap and water before eating</strong> finger food if you just handled receipts.</li>
+            <li style="margin-bottom:8px;"><strong>Keep receipts away from babies and toddlers</strong> (hand-to-mouth chewing transfers far more developer than brief adult fingertip contact).</li>
+            <li><strong>Throw thermal receipts in the trash, not paper recycling</strong>—bisphenols contaminate recycled paper streams (toilet paper, food cartons) <a class="cite" href="#ref-miller">Miller 2023</a>.</li>
+          </ol>
+        </div>
+        <div class="card" style="margin:0;border-top:4px solid var(--accent);">
+          <div class="fig-title">For Cashiers &amp; Frequent Handlers</div>
+          <ol style="padding-left:18px;margin:10px 0 0;font-size:14.8px;">
+            <li style="margin-bottom:8px;"><strong>Wear nitrile gloves</strong> during receipt-heavy shifts—proven in a <em>JAMA</em> crossover trial to eliminate receipt-driven urinary BPA spikes <a class="cite" href="#ref-ehrlich">Ehrlich 2014</a>.</li>
+            <li style="margin-bottom:8px;"><strong>Wash hands with soap and water</strong> on breaks and before eating; avoid applying alcohol hand sanitizer or hand cream right before handling rolls.</li>
+            <li style="margin-bottom:8px;"><strong>Fold receipts printed-side in</strong> and handle by edges when ungloved; avoid storing loose receipts in pockets or near snacks.</li>
+            <li><strong>Ask employers to switch paper rolls</strong> to phenol-free options (e.g., Koehler <strong>Blue4est</strong> physical thermal paper or Vitamin C–coated rolls), which are already commercially available.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: VERIFIED PRIMARY REFERENCES -->
+    <section id="references">
+      <h2>8. Primary Research &amp; Regulatory References</h2>
+      <p style="font-size:14.5px;color:var(--muted);">
+        Every citation below links directly to its primary PubMed, DOI, or official agency record. Filter by evidence tier:
+      </p>
+      <div class="ref-controls" id="refFilters">
+        <button class="filter-btn active" data-filter="all">All (18)</button>
+        <button class="filter-btn" data-filter="human">Controlled Human</button>
+        <button class="filter-btn" data-filter="bio">Biomonitoring</button>
+        <button class="filter-btn" data-filter="invitro">Ex Vivo / In Vitro</button>
+        <button class="filter-btn" data-filter="animal">Animal / CLARITY-BPA</button>
+        <button class="filter-btn" data-filter="reg">Regulatory / Reviews</button>
+      </div>
+      <ol class="ref-list" id="refList">
+        <li class="ref-item" id="ref-miller" data-tier="reg">
+          <span class="badge b-reg">Market Survey</span> <strong>Miller GZ, Tapia Pitzzu D, Cooper Sargent M, Gearhart J (2023).</strong> Bisphenols and alternative developers in thermal paper receipts from the U.S. market assessed by Fourier transform infrared spectroscopy. <em>Environmental Pollution</em> 335:122232. <a href="https://doi.org/10.1016/j.envpol.2023.122232" target="_blank" rel="noopener">DOI:10.1016/j.envpol.2023.122232</a>
+        </li>
+        <li class="ref-item" id="ref-nyakundi" data-tier="reg">
+          <span class="badge b-reg">Systematic Review (2026)</span> <strong>Nyakundi JO, Wang J (2026).</strong> Dermal Exposure to Bisphenols and Their Analogs: A Systematic Review and Narrative Synthesis (71 studies). <em>Current Environmental Health Reports</em>. <a href="https://doi.org/10.1007/s40572-026-00574-2" target="_blank" rel="noopener">DOI:10.1007/s40572-026-00574-2</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/43024037/" target="_blank" rel="noopener">PMID:43024037</a>
+        </li>
+        <li class="ref-item" id="ref-reale" data-tier="invitro">
+          <span class="badge b-invitro">Ex Vivo Human Skin</span> <strong>Reale E, Vernez D, Hopf NB (2021).</strong> Skin Absorption of Bisphenol A and Its Alternatives in Thermal Paper. <em>Annals of Work Exposures and Health</em> 65(2):206–218. <a href="https://doi.org/10.1093/annweh/wxaa095" target="_blank" rel="noopener">DOI:10.1093/annweh/wxaa095</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/33313651/" target="_blank" rel="noopener">PMID:33313651</a>
+        </li>
+        <li class="ref-item" id="ref-sasso" data-tier="human">
+          <span class="badge b-human">Controlled Human Trial</span> <strong>Sasso AF, Pirow R, Andra SS, et al. (2020).</strong> Pharmacokinetics of bisphenol A in humans following dermal administration. <em>Environment International</em> 144:106031. <a href="https://doi.org/10.1016/j.envint.2020.106031" target="_blank" rel="noopener">DOI:10.1016/j.envint.2020.106031</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/32798798/" target="_blank" rel="noopener">PMID:32798798</a>
+        </li>
+        <li class="ref-item" id="ref-liu2017" data-tier="human">
+          <span class="badge b-human">Controlled Human Trial</span> <strong>Liu J, Martin JW (2017).</strong> Prolonged Exposure to Bisphenol A from Single Dermal Contact Events. <em>Environmental Science &amp; Technology</em> 51(17):9940–9949. <a href="https://doi.org/10.1021/acs.est.7b03093" target="_blank" rel="noopener">DOI:10.1021/acs.est.7b03093</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/28759207/" target="_blank" rel="noopener">PMID:28759207</a>
+        </li>
+        <li class="ref-item" id="ref-liu2019" data-tier="human">
+          <span class="badge b-human">Controlled Human Trial</span> <strong>Liu J, Martin JW (2019).</strong> Comparison of Bisphenol A and Bisphenol S Percutaneous Absorption and Biotransformation. <em>Environmental Health Perspectives</em> 127(6):067008. <a href="https://doi.org/10.1289/ehp5044" target="_blank" rel="noopener">DOI:10.1289/ehp5044</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/31199677/" target="_blank" rel="noopener">PMID:31199677</a>
+        </li>
+        <li class="ref-item" id="ref-hormann" data-tier="human">
+          <span class="badge b-human">Controlled Human Trial</span> <strong>Hormann AM, Vom Saal FS, Nagel SC, et al. (2014).</strong> Holding thermal receipt paper and eating food after using hand sanitizer results in high serum bioactive and urine total levels of bisphenol A (BPA). <em>PLOS ONE</em> 9(10):e110509. <a href="https://doi.org/10.1371/journal.pone.0110509" target="_blank" rel="noopener">DOI:10.1371/journal.pone.0110509</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/25337790/" target="_blank" rel="noopener">PMID:25337790</a>
+        </li>
+        <li class="ref-item" id="ref-ehrlich" data-tier="human">
+          <span class="badge b-human">Controlled Human Trial</span> <strong>Ehrlich S, Calafat AM, Humblet O, Smith T, Hauser R (2014).</strong> Handling of Thermal Receipts as a Source of Exposure to Bisphenol A. <em>JAMA</em> 311(8):859–860. <a href="https://doi.org/10.1001/jama.2013.283735" target="_blank" rel="noopener">DOI:10.1001/jama.2013.283735</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/24570250/" target="_blank" rel="noopener">PMID:24570250</a>
+        </li>
+        <li class="ref-item" id="ref-biedermann" data-tier="invitro">
+          <span class="badge b-invitro">Dermal Transfer</span> <strong>Biedermann S, Tschudin P, Grob K (2010).</strong> Transfer of bisphenol A from thermal printer paper to the skin. <em>Analytical and Bioanalytical Chemistry</em> 398(1):571–576. <a href="https://doi.org/10.1007/s00216-010-3936-9" target="_blank" rel="noopener">DOI:10.1007/s00216-010-3936-9</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/20623271/" target="_blank" rel="noopener">PMID:20623271</a>
+        </li>
+        <li class="ref-item" id="ref-ndaw" data-tier="bio">
+          <span class="badge b-bio">Human Biomonitoring</span> <strong>Ndaw S, Remy A, Jargot D, Robert A (2016).</strong> Occupational exposure of cashiers to Bisphenol A via thermal paper: urinary biomonitoring study. <em>Int Arch Occup Environ Health</em> 89:935–946. <a href="https://doi.org/10.1007/s00420-016-1132-8" target="_blank" rel="noopener">DOI:10.1007/s00420-016-1132-8</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/27126703/" target="_blank" rel="noopener">PMID:27126703</a>
+        </li>
+        <li class="ref-item" id="ref-thayer" data-tier="bio">
+          <span class="badge b-bio">Human Biomonitoring</span> <strong>Thayer KA, Taylor KW, Garantziotis S, et al. (2016).</strong> Bisphenol A, Bisphenol S, and 4-Hydroxyphenyl 4-Isopropoxyphenylsulfone (BPSIP) in Urine and Blood of Cashiers. <em>Environmental Health Perspectives</em> 124(4):437–444. <a href="https://doi.org/10.1289/ehp.1409427" target="_blank" rel="noopener">DOI:10.1289/ehp.1409427</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/26309242/" target="_blank" rel="noopener">PMID:26309242</a>
+        </li>
+        <li class="ref-item" id="ref-porras" data-tier="bio">
+          <span class="badge b-bio">Human Biomonitoring</span> <strong>Porras SP, Hein&auml;l&auml; M, Santonen T (2014).</strong> Bisphenol A exposure via thermal paper receipts. <em>Toxicology Letters</em> 230(3):413–420. <a href="https://doi.org/10.1016/j.toxlet.2014.08.020" target="_blank" rel="noopener">DOI:10.1016/j.toxlet.2014.08.020</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/25175590/" target="_blank" rel="noopener">PMID:25175590</a>
+        </li>
+        <li class="ref-item" id="ref-rochester" data-tier="invitro">
+          <span class="badge b-invitro">Systematic Review</span> <strong>Rochester JR, Bolden AL (2015).</strong> Bisphenol S and F: A Systematic Review and Comparison of the Hormonal Activity of Bisphenol A Substitutes. <em>Environmental Health Perspectives</em> 123(7):643–650. <a href="https://doi.org/10.1289/ehp.1408989" target="_blank" rel="noopener">DOI:10.1289/ehp.1408989</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/25775505/" target="_blank" rel="noopener">PMID:25775505</a>
+        </li>
+        <li class="ref-item" id="ref-camacho" data-tier="animal">
+          <span class="badge b-animal">CLARITY-BPA Core</span> <strong>Camacho L, Lewis SM, Vanlandingham MM, et al. (2019).</strong> A two-year toxicology study of bisphenol A (BPA) in Sprague-Dawley rats: CLARITY-BPA core study results. <em>Food and Chemical Toxicology</em> 132:110728. <a href="https://doi.org/10.1016/j.fct.2019.110728" target="_blank" rel="noopener">DOI:10.1016/j.fct.2019.110728</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/31365888/" target="_blank" rel="noopener">PMID:31365888</a>
+        </li>
+        <li class="ref-item" id="ref-heindel" data-tier="animal">
+          <span class="badge b-animal">CLARITY-BPA Academic</span> <strong>Heindel JJ, Belcher S, Flaws JA, et al. (2020).</strong> Data integration, analysis, and interpretation of eight academic CLARITY-BPA studies. <em>Reproductive Toxicology</em> 98:29–60. <a href="https://doi.org/10.1016/j.reprotox.2020.05.014" target="_blank" rel="noopener">DOI:10.1016/j.reprotox.2020.05.014</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/32682780/" target="_blank" rel="noopener">PMID:32682780</a> (See also <span id="ref-prins">Prins et al., 2018</span>, <a href="https://doi.org/10.1289/ehp3953" target="_blank" rel="noopener">DOI:10.1289/ehp3953</a>)
+        </li>
+        <li class="ref-item" id="ref-efsa2023" data-tier="reg">
+          <span class="badge b-reg">Regulatory</span> <strong>EFSA CEP Panel (2023).</strong> Re-evaluation of the risks to public health related to the presence of bisphenol A (BPA) in foodstuffs. <em>EFSA Journal</em> 21(4):e06857. <a href="https://doi.org/10.2903/j.efsa.2023.6857" target="_blank" rel="noopener">DOI:10.2903/j.efsa.2023.6857</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/37089179/" target="_blank" rel="noopener">PMID:37089179</a>
+        </li>
+        <li class="ref-item" id="ref-leist" data-tier="reg">
+          <span class="badge b-reg">Regulatory Analysis</span> <strong>Leist M, et al. (2024).</strong> Analysis of the 250,000-fold divergence in BPA health-based guidance values. <em>Archives of Toxicology</em>. <a href="https://doi.org/10.1007/s00204-024-03778-3" target="_blank" rel="noopener">DOI:10.1007/s00204-024-03778-3</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/38806718/" target="_blank" rel="noopener">PMID:38806718</a> (See also <span id="ref-vom-saal">Vom Saal et al., 2024</span>, <a href="https://doi.org/10.1289/ehp13812" target="_blank" rel="noopener">DOI:10.1289/ehp13812</a>)
+        </li>
+        <li class="ref-item" id="ref-oehha" data-tier="reg">
+          <span class="badge b-reg">Regulatory &amp; Innovation</span> <strong>California OEHHA (2023–2025)</strong> Prop 65 BPS listings (<a href="https://oehha.ca.gov/proposition-65/crnr/bisphenol-s-bps-added-proposition-65-list-reproductive-toxicity" target="_blank" rel="noopener">oehha.ca.gov</a>); <span id="ref-eu2016"><strong>EU Reg. 2016/2235</strong></span> (<a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R2235" target="_blank" rel="noopener">EUR-Lex</a>); <span id="ref-eea"><strong>EEA / HBM4EU (2023)</strong></span> (<a href="https://www.eea.europa.eu/en/newsroom/news/public-exposure-to-bisphenol-a" target="_blank" rel="noopener">eea.europa.eu</a>); <span id="ref-bjornsdotter"><strong>Bj&ouml;rnsdotter et al. (2017)</strong></span> <a href="https://doi.org/10.1016/j.chemosphere.2017.05.070" target="_blank" rel="noopener">DOI:10.1016/j.chemosphere.2017.05.070</a>; <span id="ref-nelis"><strong>Nelis et al. (2026)</strong></span> <em>Science Advances</em> <a href="https://doi.org/10.1126/sciadv.adw9912" target="_blank" rel="noopener">DOI:10.1126/sciadv.adw9912</a>.
+        </li>
+      </ol>
+    </section>
+
+    <footer>
+      <div>Prepared independently for <a href="https://poidh.xyz/base/bounty/1604" target="_blank" rel="noopener">poidh Base Bounty #1604</a> (&ldquo;Are thermal paper receipts slowly killing us?&rdquo;). Open-source MIT license.</div>
+      <div>Educational science synthesis &mdash; not medical advice.</div>
+    </footer>
+  </main>
+
+  <script>
+    // Interactive Exposure Estimator
+    const presetEl = document.getElementById("preset");
+    const chemEl = document.getElementById("chem");
+    const receiptsEl = document.getElementById("receipts");
+    const receiptsValEl = document.getElementById("receiptsVal");
+    const handEl = document.getElementById("hand");
+    const doseOutEl = document.getElementById("doseOut");
+    const riskTagEl = document.getElementById("riskTag");
+    const calcNoteEl = document.getElementById("calcNote");
+    const doseMarkerEl = document.getElementById("doseMarker");
+
+    const PRESETS = {
+      "avg": { chem: "bps", receipts: 2, hand: "dry" },
+      "sanitizer": { chem: "bps", receipts: 2, hand: "sanitizer" },
+      "cashier-bps": { chem: "bps", receipts: 200, hand: "dry" },
+      "cashier-bpa": { chem: "bpa", receipts: 200, hand: "dry" },
+      "cashier-san": { chem: "bps", receipts: 200, hand: "sanitizer" },
+      "gloves": { chem: "bps", receipts: 200, hand: "gloves" }
+    };
+
+    function fmtDose(v) {
+      if (v === 0) return "0";
+      if (v < 0.0001) return v.toExponential(1);
+      if (v < 0.01) return v.toFixed(4);
+      if (v < 0.1) return v.toFixed(3);
+      if (v < 10) return v.toFixed(2);
+      return v.toFixed(1);
+    }
+
+    function updateCalc() {
+      const n = Number(receiptsEl.value);
+      receiptsValEl.textContent = String(n);
+      const chem = chemEl.value;
+      const hand = handEl.value;
+
+      if (chem === "free" || n === 0) {
+        doseOutEl.textContent = "0 µg/kg bw/day";
+        riskTagEl.textContent = "Zero Bisphenol Exposure";
+        riskTagEl.className = "badge b-human";
+        calcNoteEl.textContent = "Phenol-free receipts (e.g., Blue4est physical thermal paper or Vitamin C rolls) or declining paper receipts completely eliminate bisphenol transfer.";
+        doseMarkerEl.setAttribute("transform", "translate(28, 0)");
+        return;
+      }
+
+      // Fingertip transfer saturates sub-linearly with repeated dry contacts (Biedermann 2010; Porras 2014)
+      const effectiveContacts = Math.pow(n, 0.58);
+      const baseTransferUg = 1.1 * effectiveContacts; // ~1.1 ug per dry contact
+
+      // Absorption fraction (24h human skin, Reale 2021 + real-world retention range)
+      const absMap = { bpa: [0.10, 0.25], bps: [0.004, 0.02], pf201: [0.001, 0.004] };
+      // Hand condition multiplier
+      const handMap = { dry: [1, 1], wet: [5, 10], sanitizer: [20, 50], gloves: [0.01, 0.03] };
+
+      const [aLo, aHi] = absMap[chem];
+      const [hLo, hHi] = handMap[hand];
+      const bw = 70; // 70 kg adult
+
+      const lo = (baseTransferUg * aLo * hLo) / bw;
+      const hi = (baseTransferUg * aHi * hHi) / bw;
+      const mid = Math.sqrt(lo * hi);
+
+      doseOutEl.textContent = fmtDose(lo) + " – " + fmtDose(hi) + " µg/kg bw/day";
+
+      // Map mid onto log10 scale [-5, +2] -> x in [20, 740]
+      const logV = Math.max(-5, Math.min(2, Math.log10(Math.max(1e-5, mid))));
+      const x = 20 + ((logV + 5) / 7) * 720;
+      doseMarkerEl.setAttribute("transform", "translate(" + x.toFixed(1) + ", 0)");
+
+      if (mid < 0.0002) {
+        riskTagEl.textContent = "Below Even EFSA 2023 TDI";
+        riskTagEl.className = "badge b-human";
+        calcNoteEl.textContent = "Estimated dermal intake falls below even Europe's strictest 2023 threshold (0.0002 µg/kg/day). Negligible incremental risk.";
+      } else if (mid < 0.02) {
+        riskTagEl.textContent = "Low (Above EFSA 2023, Far Below BfR/FDA)";
+        riskTagEl.className = "badge b-bio";
+        calcNoteEl.textContent = "Exceeds EFSA's ultra-strict 2023 TDI (as does almost everyone's normal diet), but remains 10–1,000× below the German BfR (0.2 µg/kg/day) and U.S. EPA (50 µg/kg/day) limits.";
+      } else if (mid < 0.2) {
+        riskTagEl.textContent = "Moderate (Occupational / Sanitizer Range)";
+        riskTagEl.className = "badge b-animal";
+        calcNoteEl.textContent = "Meaningful dermal dose approaching the German BfR 2023 limit (0.2 µg/kg/day) and delivering a higher fraction of unconjugated bisphenol than oral intake. Simple precautions (avoiding sanitizer + receipts, or nitrile gloves) are strongly worthwhile.";
+      } else {
+        riskTagEl.textContent = "Elevated (Exceeds BfR 2023 Limit)";
+        riskTagEl.className = "badge b-epi";
+        calcNoteEl.textContent = "High dermal scenario exceeding both EFSA 2023 and BfR 2023 guidance values. Wearing nitrile gloves, washing with soap & water, and avoiding alcohol sanitizer before receipt contact sharply cut this exposure.";
+      }
+    }
+
+    presetEl.addEventListener("change", () => {
+      const p = PRESETS[presetEl.value];
+      if (!p) return;
+      chemEl.value = p.chem;
+      receiptsEl.value = String(p.receipts);
+      handEl.value = p.hand;
+      updateCalc();
+    });
+    [chemEl, receiptsEl, handEl].forEach(el => el.addEventListener("input", updateCalc));
+    updateCalc();
+
+    // Reference Tier Filter
+    const filterBtns = document.querySelectorAll("#refFilters .filter-btn");
+    const refItems = document.querySelectorAll("#refList .ref-item");
+    filterBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        filterBtns.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const f = btn.dataset.filter;
+        refItems.forEach(item => {
+          item.style.display = (f === "all" || item.dataset.tier === f) ? "" : "none";
+        });
+      });
+    });
+  </script>
+</body>
+</html>
